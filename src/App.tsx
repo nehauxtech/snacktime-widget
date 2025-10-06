@@ -1,9 +1,18 @@
-import SnackTimeWidget from "./components/SnackTimeWidget";
+import SnackTimeWidget from './components/SnackTimeWidget';
 
 export default function App() {
   return (
-    <div className="size-full flex items-center justify-center p-4">
-      <div className="w-full max-w-md">
+    <div
+      style={{
+        minHeight: '100vh',
+        display: 'grid',
+        placeItems: 'center',
+        background: '#f7f7f7',
+        padding: 24,
+      }}
+    >
+      {/* fixed card width; height auto */}
+      <div style={{ width: 360 }}>
         <SnackTimeWidget />
       </div>
     </div>
